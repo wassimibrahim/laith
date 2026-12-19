@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+  "checkedAt": "2026-12-19T01:16:38.692585+00:00",
   "sources": [
     {
       "id": "ports-global",
@@ -12,8 +12,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 42,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 41,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -28,7 +28,7 @@
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
       "count": 67,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -42,8 +42,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 68,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 67,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -57,8 +57,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 56,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 57,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -73,7 +73,7 @@
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
       "count": 42,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -86,10 +86,10 @@
       "enabled": true,
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
-      "state": "error",
-      "count": 0,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "count": 64,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
+      "error": null
     },
     {
       "id": "innovation",
@@ -102,8 +102,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 61,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 59,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -117,8 +117,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 61,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 58,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -132,8 +132,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 68,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 64,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -147,8 +147,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 62,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 57,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -162,8 +162,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 62,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 61,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -177,8 +177,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 53,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 52,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -192,8 +192,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 61,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 59,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -207,8 +207,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 58,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 59,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -222,8 +222,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 56,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 57,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -237,8 +237,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 37,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 38,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -253,7 +253,7 @@
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
       "count": 100,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -267,8 +267,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 62,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 61,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -282,8 +282,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 65,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 64,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -297,8 +297,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 43,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 44,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -313,7 +313,7 @@
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
       "count": 46,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -327,8 +327,8 @@
       "method": "Public news-index RSS",
       "coverage": "Search-index discovery; language and geography are query scopes, not verified asset locations.",
       "state": "ok",
-      "count": 73,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "count": 71,
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -343,7 +343,7 @@
       "coverage": "Headlines supplied by publisher; article facts require review.",
       "state": "error",
       "count": 0,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
@@ -358,7 +358,7 @@
       "coverage": "Headlines supplied by publisher; article facts require review.",
       "state": "ok",
       "count": 10,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     },
     {
@@ -373,10 +373,10 @@
       "coverage": "Headlines supplied by publisher; article facts require review.",
       "state": "ok",
       "count": 6,
-      "checkedAt": "2026-12-18T20:31:06.155797+00:00",
+      "checkedAt": "2026-12-19T01:16:38.692585+00:00",
       "error": null
     }
   ],
-  "successful": 23,
+  "successful": 24,
   "total": 25
 }
