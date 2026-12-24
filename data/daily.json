@@ -1,12 +1,18 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T02:37:30.088241+00:00",
-  "published24h": 219,
-  "discoveredToday": 46,
-  "sourceSuccess": 24,
+  "generatedAt": "2026-12-24T11:28:20.710013+00:00",
+  "published24h": 183,
+  "discoveredToday": 139,
+  "sourceSuccess": 23,
   "sourceTotal": 25,
   "topIds": [
-    "eea6465df65dcdd4c5c5",
+    "6c1ecee4f5ef44a6476a",
+    "ea23a6d80319828fcb9a",
+    "504950d3773ed34889b5",
+    "71ef399b01285c850d34",
+    "7bdb35e696a793e288de",
+    "401e871490748cc44eeb",
+    "f9c842fd9fdb397fb878",
     "a563ceef6a0cd6503493",
     "7bfdcbddd3b84d0987d1",
     "b48691dd92be82285564",
@@ -19,13 +25,7 @@
     "8ced47943eb2591abdf0",
     "3cb5822e3c39c5d2d30b",
     "b95a5c5c35f95c0d324a",
-    "33d34c7b4d8be222bd4f",
-    "d28b8bb6c1baa302e26b",
-    "c0207676d21740d20374",
-    "e56e9d7641845fd32b11",
-    "824e585eed214bd47e78",
-    "c702c012be47ee54b553",
-    "d3024b81e179f7b7ac6d"
+    "33d34c7b4d8be222bd4f"
   ],
   "caseIndex": 4,
   "note": "Automated headline screening. These are research leads, not a verified census of transactions. Rankings use sector and keyword relevance; they are not confidence scores."
