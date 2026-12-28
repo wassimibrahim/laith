@@ -1,11 +1,14 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T20:39:37.024519+00:00",
-  "published24h": 61,
-  "discoveredToday": 208,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T02:08:24.097356+00:00",
+  "published24h": 75,
+  "discoveredToday": 54,
   "sourceSuccess": 24,
   "sourceTotal": 25,
   "topIds": [
+    "3ecb6cdbc568d8edc7d7",
+    "09b3ceaea23cfb3254ad",
+    "b4ab2d6c70d33e41f709",
     "a4dbb1707000272ef1b5",
     "279aa5020e7484fc5264",
     "0d8314fc3a53f44c82f3",
@@ -16,17 +19,14 @@
     "f2554c9c0438054be375",
     "a2633c98236616c1bfcc",
     "269f648cb0c83adc5130",
+    "8bd62b8db76ce5f49ab2",
     "e28beec301b298f84e00",
-    "085d1e53fc517cbc209d",
-    "2306e4f89bbb9cb72090",
-    "c42c1bf932941879dafa",
-    "8563fa15186d4dbcbb7c",
-    "c5cbc291f4697af8e822",
-    "cbd6214c0596bcd4e00a",
-    "e5e194cc04bb2e0b9dee",
-    "e36812e0fa18f0295f12",
-    "e9e392518081242b11c6"
+    "47ae9d7048b32e460bda",
+    "585d2a7524ecf6fa3590",
+    "5de87fed273675513cdc",
+    "327e86d6d23f3c6826ff",
+    "ff53da798c0a07a4a33e"
   ],
-  "caseIndex": 1,
+  "caseIndex": 2,
   "note": "Automated headline screening. These are research leads, not a verified census of transactions. Rankings use sector and keyword relevance; they are not confidence scores."
 }
