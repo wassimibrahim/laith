@@ -1,12 +1,13 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T21:52:08.330640+00:00",
-  "published24h": 211,
-  "discoveredToday": 321,
-  "sourceSuccess": 23,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T02:44:06.611487+00:00",
+  "published24h": 203,
+  "discoveredToday": 68,
+  "sourceSuccess": 24,
   "sourceTotal": 25,
   "topIds": [
     "0645be3ab85a91b21dce",
+    "af87c4a6c91e96127119",
     "2a457e5bfc85b7670b42",
     "95b973cdb5f88801b89c",
     "42dd4862909dbc750143",
@@ -24,9 +25,8 @@
     "a93e7e4a770fe8366f63",
     "bc1f49baf3902ee01301",
     "d2ffa826b54164024ea9",
-    "a86616a05acfd1ac859c",
-    "6f591f79ee0f394dc23d"
+    "a86616a05acfd1ac859c"
   ],
-  "caseIndex": 5,
+  "caseIndex": 1,
   "note": "Automated headline screening. These are research leads, not a verified census of transactions. Rankings use sector and keyword relevance; they are not confidence scores."
 }
